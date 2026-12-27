@@ -7,13 +7,13 @@ https://github.com/user-attachments/assets/83372f73-eb11-44eb-89fd-4d0716ac08cb
 
 <h1 align="center">G+ Ghost Clicker</h1>
 
-<h1 align="center">G+ Ghost Clicker</h1>
 
 <p align="center">
   Minimal Windows background auto-clicker, key presser, and macro recorder.<br />
   Automate one window without moving your cursor, stealing focus, or interrupting other apps.
 </p>
 
+<img width="277" height="299" alt="image" src="https://github.com/user-attachments/assets/e4554f6a-1f16-48f9-8e87-f307d254fa53" />
 
 
 
