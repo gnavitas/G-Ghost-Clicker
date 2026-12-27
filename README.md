@@ -1,6 +1,7 @@
 <p align="center">
   <img src="assets/logo.png" width="96" height="96" alt="G+ Ghost Clicker logo" />
 </p>
+https://github.com/user-attachments/assets/83372f73-eb11-44eb-89fd-4d0716ac08cb
 
 <h1 align="center">G+ Ghost Clicker</h1>
 
@@ -8,6 +9,11 @@
   Minimal Windows background auto-clicker, key presser, and macro recorder.<br />
   Automate one window without moving your cursor, stealing focus, or interrupting other apps.
 </p>
+
+
+
+
+
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0ea5e9?style=flat-square" />
