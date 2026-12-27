@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/logo.png" width="96" height="96" alt="G+ Ghost Clicker logo" />
 </p>
-https://github.com/user-attachments/assets/83372f73-eb11-44eb-89fd-4d0716ac08cb
+<Video></Video>https://github.com/user-attachments/assets/83372f73-eb11-44eb-89fd-4d0716ac08cb </video>
 
 <h1 align="center">G+ Ghost Clicker</h1>
 
